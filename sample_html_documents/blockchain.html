@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blockchain Technology - Wikipedia</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Lato, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            background-color: #f6f6f6;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 20px;
+            border: 1px solid #a2a9b1;
+        }
+        h1 {
+            font-family: 'Linux Libertine', Georgia, Times, serif;
+            border-bottom: 3px solid #a2a9b1;
+            padding-bottom: 5px;
+            margin-bottom: 20px;
+        }
+        h2 {
+            font-family: 'Linux Libertine', Georgia, Times, serif;
+            border-bottom: 1px solid #a2a9b1;
+            padding-bottom: 3px;
+            margin-top: 30px;
+        }
+        .infobox {
+            float: right;
+            width: 300px;
+            border: 1px solid #a2a9b1;
+            margin: 0 0 20px 20px;
+            padding: 10px;
+            background-color: #f8f9fa;
+        }
+        .infobox h3 {
+            margin-top: 0;
+            text-align: center;
+            background-color: #ccccff;
+            padding: 5px;
+            margin: -10px -10px 10px -10px;
+        }
+        .toc {
+            border: 1px solid #a2a9b1;
+            background-color: #f8f9fa;
+            padding: 10px;
+            display: inline-block;
+            margin: 20px 0;
+        }
+        .toc h3 {
+            margin-top: 0;
+        }
+        .toc ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+        .toc li {
+            margin: 5px 0;
+        }
+        .toc a {
+            text-decoration: none;
+            color: #0645ad;
+        }
+        .toc a:hover {
+            text-decoration: underline;
+        }
+        a {
+            color: #0645ad;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        .reference {
+            font-size: 0.8em;
+            color: #0645ad;
+        }
+        .see-also {
+            background-color: #f8f9fa;
+            border: 1px solid #a2a9b1;
+            padding: 10px;
+            margin: 20px 0;
+        }
+        @media (max-width: 768px) {
+            .infobox {
+                float: none;
+                width: 100%;
+                margin: 20px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="infobox">
+            <h3>Blockchain</h3>
+            <p><strong>Type:</strong> Distributed ledger technology</p>
+            <p><strong>Invented:</strong> 2008 (by Satoshi Nakamoto)</p>
+            <p><strong>First implementation:</strong> Bitcoin (2009)</p>
+            <p><strong>Key features:</strong> Decentralization, Immutability, Transparency</p>
+            <p><strong>Market cap:</strong> $1+ trillion (crypto market)</p>
+        </div>
+
+        <h1>Blockchain Technology</h1>
+
+        <p><strong>Blockchain</strong> is a distributed ledger technology that maintains a continuously growing list of records, called blocks, which are linked and secured using cryptography. Each block contains a cryptographic hash of the previous block, a timestamp, and transaction data.</p>
+
+        <div class="toc">
+            <h3>Contents</h3>
+            <ul>
+                <li><a href="#fundamentals">1. Fundamentals</a></li>
+                <li><a href="#how-it-works">2. How Blockchain Works</a></li>
+                <li><a href="#types">3. Types of Blockchain</a></li>
+                <li><a href="#applications">4. Applications</a></li>
+                <li><a href="#advantages">5. Advantages and Disadvantages</a></li>
+                <li><a href="#challenges">6. Challenges and Limitations</a></li>
+                <li><a href="#future">7. Future Prospects</a></li>
+            </ul>
+        </div>
+
+        <h2 id="fundamentals">Fundamentals</h2>
+        <p>A blockchain is essentially a digital ledger of transactions that is duplicated and distributed across the entire network of computer systems on the blockchain. Each block in the chain contains a number of transactions, and every time a new transaction occurs on the blockchain, a record of that transaction is added to every participant's ledger.</p>
+
+        <h3>Key Characteristics</h3>
+        <ul>
+            <li><strong>Decentralization:</strong> No single point of control or failure</li>
+            <li><strong>Immutability:</strong> Once data is recorded, it cannot be easily altered</li>
+            <li><strong>Transparency:</strong> All transactions are visible to network participants</li>
+            <li><strong>Consensus:</strong> Network participants must agree on the validity of transactions</li>
+            <li><strong>Cryptographic Security:</strong> Uses advanced cryptography to secure data</li>
+        </ul>
+
+        <h2 id="how-it-works">How Blockchain Works</h2>
+        <h3>Transaction Process</h3>
+        <ol>
+            <li><strong>Transaction Initiation:</strong> A user initiates a transaction</li>
+            <li><strong>Digital Signature:</strong> The transaction is digitally signed using the user's private key</li>
+            <li><strong>Broadcasting:</strong> The transaction is broadcast to the network</li>
+            <li><strong>Validation:</strong> Network nodes validate the transaction using consensus mechanisms</li>
+            <li><strong>Block Creation:</strong> Valid transactions are grouped into a block</li>
+            <li><strong>Mining/Consensus:</strong> The block is added to the chain through mining or other consensus methods</li>
+            <li><strong>Distribution:</strong> The updated blockchain is distributed across the network</li>
+        </ol>
+
+        <h3>Consensus Mechanisms</h3>
+        <h4>Proof of Work (PoW)</h4>
+        <p>Miners compete to solve complex mathematical puzzles to validate transactions and create new blocks. Used by Bitcoin.</p>
+
+        <h4>Proof of Stake (PoS)</h4>
+        <p>Validators are chosen to create new blocks based on their stake in the network. More energy-efficient than PoW.</p>
+
+        <h4>Delegated Proof of Stake (DPoS)</h4>
+        <p>Token holders vote for delegates who validate transactions on their behalf. Faster than traditional PoS.</p>
+
+        <h4>Proof of Authority (PoA)</h4>
+        <p>Validators are pre-approved identities. Common in private blockchain networks.</p>
+
+        <h2 id="types">Types of Blockchain</h2>
+        <h3>Public Blockchain</h3>
+        <p>Open to everyone, fully decentralized, and secured by cryptography. Anyone can participate in the network, view transactions, and contribute to consensus.</p>
+        <p><strong>Examples:</strong> Bitcoin, Ethereum, Litecoin</p>
+
+        <h3>Private Blockchain</h3>
+        <p>Restricted access blockchain where only specific organizations or individuals can participate. Offers more control and privacy.</p>
+        <p><strong>Use cases:</strong> Enterprise solutions, internal company processes</p>
+
+        <h3>Consortium Blockchain</h3>
+        <p>Semi-decentralized blockchain controlled by a group of organizations. Combines benefits of both public and private blockchains.</p>
+        <p><strong>Use cases:</strong> Industry collaborations, supply chain management</p>
+
+        <h3>Hybrid Blockchain</h3>
+        <p>Combination of public and private blockchain elements, allowing controlled access with selective transparency.</p>
+
+        <h2 id="applications">Applications</h2>
+        <h3>Cryptocurrency</h3>
+        <p>The most well-known application of blockchain technology, enabling digital currencies like Bitcoin, Ethereum, and thousands of other cryptocurrencies.</p>
+
+        <h3>Smart Contracts</h3>
+        <p>Self-executing contracts with terms directly written into code. They automatically execute when predetermined conditions are met.</p>
+        <p><strong>Platforms:</strong> Ethereum, Cardano, Solana</p>
+
+        <h3>Supply Chain Management</h3>
+        <p>Tracking products from manufacture to delivery, ensuring authenticity and reducing counterfeiting.</p>
+        <p><strong>Examples:</strong> Food traceability, pharmaceutical supply chains, luxury goods authentication</p>
+
+        <h3>Digital Identity</h3>
+        <p>Secure, verifiable digital identities that users control, reducing identity theft and improving privacy.</p>
+
+        <h3>Healthcare</h3>
+        <ul>
+            <li>Secure patient record management</li>
+            <li>Drug traceability and anti-counterfeiting</li>
+            <li>Clinical trial data integrity</li>
+            <li>Medical device authentication</li>
+        </ul>
+
+        <h3>Real Estate</h3>
+        <ul>
+            <li>Property title management</li>
+            <li>Transparent property transactions</li>
+            <li>Real estate tokenization</li>
+            <li>Rental agreement automation</li>
+        </ul>
+
+        <h3>Voting and Governance</h3>
+        <p>Secure, transparent, and verifiable electronic voting systems that can increase trust in democratic processes.</p>
+
+        <h3>Intellectual Property</h3>
+        <p>Timestamped proof of creation and ownership for patents, copyrights, and trademarks.</p>
+
+        <h2 id="advantages">Advantages and Disadvantages</h2>
+        <h3>Advantages</h3>
+        <ul>
+            <li><strong>Decentralization:</strong> Eliminates single points of failure and reduces dependence on intermediaries</li>
+            <li><strong>Security:</strong> Cryptographic protection and distributed nature make it highly secure</li>
+            <li><strong>Transparency:</strong> All transactions are publicly verifiable</li>
+            <li><strong>Immutability:</strong> Data cannot be easily altered once recorded</li>
+            <li><strong>Global Access:</strong> Available 24/7 worldwide without geographical restrictions</li>
+            <li><strong>Cost Reduction:</strong> Eliminates intermediaries and reduces transaction costs</li>
+        </ul>
+
+        <h3>Disadvantages</h3>
+        <ul>
+            <li><strong>Energy Consumption:</strong> Proof of Work consensus mechanisms require significant energy</li>
+            <li><strong>Scalability:</strong> Current blockchain networks have limited transaction throughput</li>
+            <li><strong>Regulatory Uncertainty:</strong> Evolving legal frameworks create compliance challenges</li>
+            <li><strong>Technical Complexity:</strong> Difficult for non-technical users to understand and use</li>
+            <li><strong>Irreversibility:</strong> Mistakes cannot be easily corrected once transactions are confirmed</li>
+        </ul>
+
+        <h2 id="challenges">Challenges and Limitations</h2>
+        <h3>Scalability Issues</h3>
+        <p>Bitcoin processes ~7 transactions per second, Ethereum ~15 TPS, compared to Visa's ~24,000 TPS capacity.</p>
+
+        <h3>Energy Consumption</h3>
+        <p>Bitcoin network consumes more electricity annually than some countries, raising environmental concerns.</p>
+
+        <h3>Regulatory Compliance</h3>
+        <p>Varying regulations across jurisdictions create compliance challenges for blockchain applications.</p>
+
+        <h3>User Experience</h3>
+        <p>Complex key management, transaction fees, and confirmation times hinder mainstream adoption.</p>
+
+        <h3>Interoperability</h3>
+        <p>Different blockchain networks often cannot communicate effectively with each other.</p>
+
+        <h2 id="future">Future Prospects</h2>
+        <h3>Layer 2 Solutions</h3>
+        <p>Technologies like Lightning Network and Ethereum's Layer 2 solutions aim to improve scalability and reduce costs.</p>
+
+        <h3>Central Bank Digital Currencies (CBDCs)</h3>
+        <p>Government-issued digital currencies built on blockchain technology, combining benefits of digital payments with monetary policy control.</p>
+
+        <h3>DeFi (Decentralized Finance)</h3>
+        <p>Financial services built on blockchain without traditional intermediaries, including lending, borrowing, and trading platforms.</p>
+
+        <h3>NFTs (Non-Fungible Tokens)</h3>
+        <p>Unique digital assets representing ownership of digital or physical items, revolutionizing digital ownership and creator economies.</p>
+
+        <h3>Web3 and the Metaverse</h3>
+        <p>Decentralized internet infrastructure and virtual worlds built on blockchain technology.</p>
+
+        <h3>Sustainability Improvements</h3>
+        <p>Transition to more energy-efficient consensus mechanisms and carbon-neutral blockchain networks.</p>
+
+        <div class="see-also">
+            <h3>See also</h3>
+            <ul>
+                <li><a href="#">Cryptocurrency</a></li>
+                <li><a href="#">Distributed Computing</a></li>
+                <li><a href="#">Cryptography</a></li>
+                <li><a href="#">Digital Currency</a></li>
+                <li><a href="#">Smart Contracts</a></li>
+                <li><a href="#">Decentralized Finance</a></li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>

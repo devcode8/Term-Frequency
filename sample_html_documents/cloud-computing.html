@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cloud Computing - Wikipedia</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Lato, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            background-color: #f6f6f6;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 20px;
+            border: 1px solid #a2a9b1;
+        }
+        h1 {
+            font-family: 'Linux Libertine', Georgia, Times, serif;
+            border-bottom: 3px solid #a2a9b1;
+            padding-bottom: 5px;
+            margin-bottom: 20px;
+        }
+        h2 {
+            font-family: 'Linux Libertine', Georgia, Times, serif;
+            border-bottom: 1px solid #a2a9b1;
+            padding-bottom: 3px;
+            margin-top: 30px;
+        }
+        .infobox {
+            float: right;
+            width: 300px;
+            border: 1px solid #a2a9b1;
+            margin: 0 0 20px 20px;
+            padding: 10px;
+            background-color: #f8f9fa;
+        }
+        .infobox h3 {
+            margin-top: 0;
+            text-align: center;
+            background-color: #ccccff;
+            padding: 5px;
+            margin: -10px -10px 10px -10px;
+        }
+        .toc {
+            border: 1px solid #a2a9b1;
+            background-color: #f8f9fa;
+            padding: 10px;
+            display: inline-block;
+            margin: 20px 0;
+        }
+        .toc h3 {
+            margin-top: 0;
+        }
+        .toc ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+        .toc li {
+            margin: 5px 0;
+        }
+        .toc a {
+            text-decoration: none;
+            color: #0645ad;
+        }
+        .toc a:hover {
+            text-decoration: underline;
+        }
+        a {
+            color: #0645ad;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        .reference {
+            font-size: 0.8em;
+            color: #0645ad;
+        }
+        .see-also {
+            background-color: #f8f9fa;
+            border: 1px solid #a2a9b1;
+            padding: 10px;
+            margin: 20px 0;
+        }
+        @media (max-width: 768px) {
+            .infobox {
+                float: none;
+                width: 100%;
+                margin: 20px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="infobox">
+            <h3>Cloud Computing</h3>
+            <p><strong>Type:</strong> Computing paradigm</p>
+            <p><strong>First introduced:</strong> 1960s (concept), 2006 (modern)</p>
+            <p><strong>Key providers:</strong> AWS, Microsoft Azure, Google Cloud</p>
+            <p><strong>Market size:</strong> $545 billion (2022)</p>
+            <p><strong>Deployment models:</strong> Public, Private, Hybrid, Multi-cloud</p>
+        </div>
+
+        <h1>Cloud Computing</h1>
+
+        <p><strong>Cloud computing</strong> is the on-demand availability of computer system resources, especially data storage (cloud storage) and computing power, without direct active management by the user. Large clouds often have functions distributed over multiple locations, each location being a data center.</p>
+
+        <div class="toc">
+            <h3>Contents</h3>
+            <ul>
+                <li><a href="#definition">1. Definition and Characteristics</a></li>
+                <li><a href="#service-models">2. Service Models</a></li>
+                <li><a href="#deployment-models">3. Deployment Models</a></li>
+                <li><a href="#benefits">4. Benefits and Advantages</a></li>
+                <li><a href="#challenges">5. Challenges and Concerns</a></li>
+                <li><a href="#providers">6. Major Cloud Providers</a></li>
+                <li><a href="#future">7. Future Trends</a></li>
+            </ul>
+        </div>
+
+        <h2 id="definition">Definition and Characteristics</h2>
+        <p>Cloud computing relies on sharing of resources to achieve coherence and typically uses a "pay-as-you-go" model, which can help in reducing capital expenses but may also lead to unexpected operating expenses for users unfamiliar with cloud computing pricing models.</p>
+
+        <p>The National Institute of Standards and Technology (NIST) defines cloud computing by five essential characteristics:</p>
+        <ul>
+            <li><strong>On-demand self-service:</strong> Users can provision computing capabilities automatically without requiring human interaction with service providers</li>
+            <li><strong>Broad network access:</strong> Capabilities are available over the network and accessed through standard mechanisms</li>
+            <li><strong>Resource pooling:</strong> Computing resources are pooled to serve multiple consumers using a multi-tenant model</li>
+            <li><strong>Rapid elasticity:</strong> Capabilities can be elastically provisioned and released to scale rapidly outward and inward</li>
+            <li><strong>Measured service:</strong> Cloud systems automatically control and optimize resource use by leveraging metering capabilities</li>
+        </ul>
+
+        <h2 id="service-models">Service Models</h2>
+        <h3>Infrastructure as a Service (IaaS)</h3>
+        <p>IaaS provides virtualized computing resources over the internet. This includes virtual machines, storage, networks, and operating systems. Users have control over operating systems, storage, and deployed applications, but do not manage the underlying cloud infrastructure.</p>
+        <p><strong>Examples:</strong> Amazon EC2, Microsoft Azure Virtual Machines, Google Compute Engine</p>
+
+        <h3>Platform as a Service (PaaS)</h3>
+        <p>PaaS provides a platform allowing customers to develop, run, and manage applications without dealing with the infrastructure. It includes operating systems, programming language execution environments, databases, and web servers.</p>
+        <p><strong>Examples:</strong> Heroku, Google App Engine, Microsoft Azure App Service</p>
+
+        <h3>Software as a Service (SaaS)</h3>
+        <p>SaaS delivers software applications over the internet, on a subscription basis. Users access applications running on cloud infrastructure through a web browser or application interface.</p>
+        <p><strong>Examples:</strong> Salesforce, Microsoft 365, Google Workspace, Dropbox</p>
+
+        <h3>Function as a Service (FaaS)</h3>
+        <p>FaaS, also known as serverless computing, allows developers to execute code in response to events without managing servers. The cloud provider automatically manages the infrastructure and scaling.</p>
+        <p><strong>Examples:</strong> AWS Lambda, Azure Functions, Google Cloud Functions</p>
+
+        <h2 id="deployment-models">Deployment Models</h2>
+        <h3>Public Cloud</h3>
+        <p>Public clouds are owned and operated by third-party cloud service providers and deliver computing resources over the internet. Resources are shared among multiple organizations and users.</p>
+
+        <h3>Private Cloud</h3>
+        <p>Private clouds are computing resources used exclusively by one business or organization. They can be physically located at the organization's on-site datacenter or hosted by a third-party service provider.</p>
+
+        <h3>Hybrid Cloud</h3>
+        <p>Hybrid clouds combine public and private clouds, allowing data and applications to be shared between them. This provides greater flexibility and optimization of existing infrastructure, security, and compliance.</p>
+
+        <h3>Multi-cloud</h3>
+        <p>Multi-cloud refers to the use of multiple cloud computing services from different providers within a single architecture to avoid dependence on any single vendor.</p>
+
+        <h2 id="benefits">Benefits and Advantages</h2>
+        <ul>
+            <li><strong>Cost Efficiency:</strong> Reduces the need for large capital expenditures on hardware and infrastructure</li>
+            <li><strong>Scalability:</strong> Resources can be scaled up or down based on demand</li>
+            <li><strong>Accessibility:</strong> Data and applications are accessible from anywhere with an internet connection</li>
+            <li><strong>Reliability:</strong> Built-in redundancy and backup systems ensure high availability</li>
+            <li><strong>Automatic Updates:</strong> Software updates and security patches are handled by the provider</li>
+            <li><strong>Collaboration:</strong> Multiple users can work on the same documents and projects simultaneously</li>
+            <li><strong>Disaster Recovery:</strong> Data backup and recovery services protect against data loss</li>
+        </ul>
+
+        <h2 id="challenges">Challenges and Concerns</h2>
+        <ul>
+            <li><strong>Security and Privacy:</strong> Concerns about data security and privacy when stored on third-party servers</li>
+            <li><strong>Downtime:</strong> Dependence on internet connectivity and service provider uptime</li>
+            <li><strong>Limited Control:</strong> Less control over infrastructure and security compared to on-premises solutions</li>
+            <li><strong>Compliance:</strong> Meeting regulatory requirements can be challenging with cloud storage</li>
+            <li><strong>Vendor Lock-in:</strong> Difficulty in migrating data and applications between different cloud providers</li>
+            <li><strong>Bandwidth Limitations:</strong> Large amounts of data transfer can be slow and expensive</li>
+        </ul>
+
+        <h2 id="providers">Major Cloud Providers</h2>
+        <h3>Amazon Web Services (AWS)</h3>
+        <p>Launched in 2006, AWS is the world's largest cloud provider, offering over 200 services including computing, storage, databases, networking, analytics, and machine learning.</p>
+
+        <h3>Microsoft Azure</h3>
+        <p>Microsoft's cloud platform provides a range of services including virtual computing, analytics, storage, and networking. It's particularly strong in hybrid cloud solutions and enterprise integration.</p>
+
+        <h3>Google Cloud Platform (GCP)</h3>
+        <p>Google's cloud platform offers computing, data storage, data analytics, and machine learning services. It's known for its strong data analytics and AI capabilities.</p>
+
+        <h3>Other Providers</h3>
+        <p>Other significant providers include IBM Cloud, Oracle Cloud, Alibaba Cloud, and numerous specialized providers focusing on specific industries or services.</p>
+
+        <h2 id="future">Future Trends</h2>
+        <ul>
+            <li><strong>Edge Computing:</strong> Processing data closer to where it's generated to reduce latency</li>
+            <li><strong>Serverless Computing:</strong> Growing adoption of Function as a Service (FaaS) models</li>
+            <li><strong>AI and Machine Learning Integration:</strong> Cloud providers offering more AI/ML services and tools</li>
+            <li><strong>Quantum Computing:</strong> Early-stage quantum computing services becoming available</li>
+            <li><strong>Sustainability:</strong> Focus on green computing and renewable energy in data centers</li>
+            <li><strong>Multi-cloud Strategies:</strong> Organizations adopting multiple cloud providers to avoid vendor lock-in</li>
+            <li><strong>Container Orchestration:</strong> Increased use of Kubernetes and containerized applications</li>
+        </ul>
+
+        <div class="see-also">
+            <h3>See also</h3>
+            <ul>
+                <li><a href="#">Distributed Computing</a></li>
+                <li><a href="#">Grid Computing</a></li>
+                <li><a href="#">Utility Computing</a></li>
+                <li><a href="#">Virtualization</a></li>
+                <li><a href="#">Edge Computing</a></li>
+                <li><a href="#">Serverless Computing</a></li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>

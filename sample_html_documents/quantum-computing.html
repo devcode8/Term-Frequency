@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quantum Computing - Wikipedia</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Lato, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            background-color: #f6f6f6;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 20px;
+            border: 1px solid #a2a9b1;
+        }
+        h1 {
+            font-family: 'Linux Libertine', Georgia, Times, serif;
+            border-bottom: 3px solid #a2a9b1;
+            padding-bottom: 5px;
+            margin-bottom: 20px;
+        }
+        h2 {
+            font-family: 'Linux Libertine', Georgia, Times, serif;
+            border-bottom: 1px solid #a2a9b1;
+            padding-bottom: 3px;
+            margin-top: 30px;
+        }
+        .infobox {
+            float: right;
+            width: 300px;
+            border: 1px solid #a2a9b1;
+            margin: 0 0 20px 20px;
+            padding: 10px;
+            background-color: #f8f9fa;
+        }
+        .infobox h3 {
+            margin-top: 0;
+            text-align: center;
+            background-color: #ccccff;
+            padding: 5px;
+            margin: -10px -10px 10px -10px;
+        }
+        .toc {
+            border: 1px solid #a2a9b1;
+            background-color: #f8f9fa;
+            padding: 10px;
+            display: inline-block;
+            margin: 20px 0;
+        }
+        .toc h3 {
+            margin-top: 0;
+        }
+        .toc ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+        .toc li {
+            margin: 5px 0;
+        }
+        .toc a {
+            text-decoration: none;
+            color: #0645ad;
+        }
+        .toc a:hover {
+            text-decoration: underline;
+        }
+        a {
+            color: #0645ad;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        .reference {
+            font-size: 0.8em;
+            color: #0645ad;
+        }
+        .see-also {
+            background-color: #f8f9fa;
+            border: 1px solid #a2a9b1;
+            padding: 10px;
+            margin: 20px 0;
+        }
+        @media (max-width: 768px) {
+            .infobox {
+                float: none;
+                width: 100%;
+                margin: 20px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="infobox">
+            <h3>Quantum Computing</h3>
+            <p><strong>Field:</strong> Computer Science, Physics</p>
+            <p><strong>First proposed:</strong> 1980s (Richard Feynman)</p>
+            <p><strong>Key concept:</strong> Quantum superposition and entanglement</p>
+            <p><strong>Market size:</strong> $1.6 billion (2023)</p>
+            <p><strong>Major players:</strong> IBM, Google, Microsoft, Amazon</p>
+        </div>
+
+        <h1>Quantum Computing</h1>
+
+        <p><strong>Quantum computing</strong> is a type of computation that harnesses the collective properties of quantum states, such as superposition, interference, and entanglement, to perform calculations. The devices that perform quantum computations are known as quantum computers.</p>
+
+        <div class="toc">
+            <h3>Contents</h3>
+            <ul>
+                <li><a href="#fundamentals">1. Quantum Fundamentals</a></li>
+                <li><a href="#quantum-bits">2. Quantum Bits (Qubits)</a></li>
+                <li><a href="#principles">3. Key Principles</a></li>
+                <li><a href="#algorithms">4. Quantum Algorithms</a></li>
+                <li><a href="#hardware">5. Hardware Implementations</a></li>
+                <li><a href="#applications">6. Applications</a></li>
+                <li><a href="#challenges">7. Challenges and Limitations</a></li>
+                <li><a href="#future">8. Future Prospects</a></li>
+            </ul>
+        </div>
+
+        <h2 id="fundamentals">Quantum Fundamentals</h2>
+        <p>Quantum computing leverages quantum mechanical phenomena to process information in ways that classical computers cannot. Unlike classical computers that use bits (0 or 1), quantum computers use quantum bits (qubits) that can exist in superposition of both states simultaneously.</p>
+
+        <p>The field was first proposed by physicist Richard Feynman in 1982, who suggested that quantum computers could simulate quantum systems more efficiently than classical computers. The theoretical foundation was further developed by David Deutsch in the 1980s.</p>
+
+        <h3>Classical vs. Quantum Computing</h3>
+        <ul>
+            <li><strong>Classical Bits:</strong> Can be either 0 or 1</li>
+            <li><strong>Quantum Bits (Qubits):</strong> Can be 0, 1, or both simultaneously (superposition)</li>
+            <li><strong>Processing:</strong> Classical computers process bits sequentially; quantum computers can process multiple possibilities simultaneously</li>
+            <li><strong>Storage:</strong> n classical bits store one value; n qubits can store 2^n values simultaneously</li>
+        </ul>
+
+        <h2 id="quantum-bits">Quantum Bits (Qubits)</h2>
+        <p>A qubit is the basic unit of quantum information, analogous to the classical bit. However, while a classical bit can only be in one of two states (0 or 1), a qubit can exist in a superposition of both states.</p>
+
+        <h3>Qubit Properties</h3>
+        <ul>
+            <li><strong>Superposition:</strong> Can exist in multiple states simultaneously</li>
+            <li><strong>Coherence:</strong> Maintains quantum properties for a limited time</li>
+            <li><strong>Measurement:</strong> Collapses to either 0 or 1 when measured</li>
+            <li><strong>Entanglement:</strong> Can be correlated with other qubits instantaneously</li>
+        </ul>
+
+        <h3>Physical Implementations</h3>
+        <ul>
+            <li><strong>Superconducting Circuits:</strong> Used by IBM, Google, and others</li>
+            <li><strong>Trapped Ions:</strong> Used by IonQ and Honeywell</li>
+            <li><strong>Topological Qubits:</strong> Being developed by Microsoft</li>
+            <li><strong>Photonic Qubits:</strong> Used in photonic quantum computers</li>
+            <li><strong>Silicon Spin Qubits:</strong> Leveraging existing semiconductor technology</li>
+        </ul>
+
+        <h2 id="principles">Key Principles</h2>
+        <h3>Superposition</h3>
+        <p>Superposition allows a qubit to exist in a combination of both 0 and 1 states simultaneously. This enables quantum computers to explore multiple solution paths at once, providing exponential scaling advantages for certain problems.</p>
+
+        <h3>Entanglement</h3>
+        <p>Quantum entanglement is a phenomenon where qubits become interconnected such that the measurement of one qubit instantly affects the state of another, regardless of the distance between them. This property is crucial for many quantum algorithms.</p>
+
+        <h3>Interference</h3>
+        <p>Quantum interference allows quantum algorithms to amplify correct answers and cancel out wrong ones through constructive and destructive interference patterns.</p>
+
+        <h3>Decoherence</h3>
+        <p>Decoherence is the loss of quantum properties due to interaction with the environment. It's one of the main challenges in quantum computing, as quantum states are extremely fragile.</p>
+
+        <h2 id="algorithms">Quantum Algorithms</h2>
+        <h3>Shor's Algorithm</h3>
+        <p>Developed by Peter Shor in 1994, this algorithm can efficiently factor large integers, which would break many current cryptographic systems. It demonstrates exponential speedup over classical factoring algorithms.</p>
+
+        <h3>Grover's Algorithm</h3>
+        <p>Lov Grover's 1996 algorithm provides a quadratic speedup for searching unsorted databases, reducing the time complexity from O(n) to O(√n).</p>
+
+        <h3>Quantum Simulation Algorithms</h3>
+        <p>These algorithms simulate quantum systems, which is extremely difficult for classical computers. Applications include modeling molecular interactions and materials science.</p>
+
+        <h3>Variational Quantum Eigensolver (VQE)</h3>
+        <p>A hybrid classical-quantum algorithm used to find ground states of quantum systems, particularly useful for chemistry and materials science applications.</p>
+
+        <h3>Quantum Approximate Optimization Algorithm (QAOA)</h3>
+        <p>Designed to solve combinatorial optimization problems, showing promise for logistics, finance, and machine learning applications.</p>
+
+        <h2 id="hardware">Hardware Implementations</h2>
+        <h3>Superconducting Quantum Computers</h3>
+        <p>Use superconducting circuits cooled to near absolute zero. These systems offer fast gate operations but require sophisticated cooling systems.</p>
+        <p><strong>Advantages:</strong> Fast operations, scalable architecture</p>
+        <p><strong>Disadvantages:</strong> Requires extreme cooling, limited coherence time</p>
+
+        <h3>Trapped Ion Systems</h3>
+        <p>Use individually trapped ions as qubits, manipulated by laser pulses. These systems offer high-fidelity operations and long coherence times.</p>
+        <p><strong>Advantages:</strong> High fidelity, long coherence times, universal gate sets</p>
+        <p><strong>Disadvantages:</strong> Slower operations, complex laser systems</p>
+
+        <h3>Photonic Quantum Computers</h3>
+        <p>Use photons as qubits, offering natural room-temperature operation and network connectivity.</p>
+        <p><strong>Advantages:</strong> Room temperature operation, network compatibility</p>
+        <p><strong>Disadvantages:</strong> Probabilistic operations, complex photon manipulation</p>
+
+        <h3>Neutral Atom Systems</h3>
+        <p>Use laser-cooled neutral atoms trapped by optical tweezers, offering flexibility in qubit arrangement.</p>
+
+        <h2 id="applications">Applications</h2>
+        <h3>Cryptography and Security</h3>
+        <ul>
+            <li><strong>Breaking Encryption:</strong> Shor's algorithm threatens current RSA encryption</li>
+            <li><strong>Quantum Cryptography:</strong> Quantum key distribution for unbreakable communication</li>
+            <li><strong>Post-Quantum Cryptography:</strong> Developing quantum-resistant encryption methods</li>
+        </ul>
+
+        <h3>Drug Discovery and Healthcare</h3>
+        <ul>
+            <li><strong>Molecular Simulation:</strong> Modeling complex biological molecules</li>
+            <li><strong>Drug Optimization:</strong> Finding optimal drug compounds and interactions</li>
+            <li><strong>Protein Folding:</strong> Understanding protein structures for disease treatment</li>
+            <li><strong>Personalized Medicine:</strong> Tailoring treatments based on quantum-simulated biological models</li>
+        </ul>
+
+        <h3>Financial Services</h3>
+        <ul>
+            <li><strong>Portfolio Optimization:</strong> Managing investment risks and returns</li>
+            <li><strong>Fraud Detection:</strong> Identifying patterns in financial transactions</li>
+            <li><strong>Risk Analysis:</strong> Monte Carlo simulations for financial modeling</li>
+            <li><strong>Algorithmic Trading:</strong> Optimizing trading strategies</li>
+        </ul>
+
+        <h3>Optimization Problems</h3>
+        <ul>
+            <li><strong>Logistics:</strong> Route optimization and supply chain management</li>
+            <li><strong>Traffic Flow:</strong> Optimizing transportation systems</li>
+            <li><strong>Resource Allocation:</strong> Efficient distribution of resources</li>
+            <li><strong>Scheduling:</strong> Complex scheduling problems in various industries</li>
+        </ul>
+
+        <h3>Machine Learning and AI</h3>
+        <ul>
+            <li><strong>Quantum Machine Learning:</strong> Leveraging quantum properties for learning algorithms</li>
+            <li><strong>Pattern Recognition:</strong> Enhanced pattern recognition capabilities</li>
+            <li><strong>Optimization:</strong> Solving complex optimization problems in AI</li>
+            <li><strong>Neural Networks:</strong> Quantum-enhanced neural network architectures</li>
+        </ul>
+
+        <h2 id="challenges">Challenges and Limitations</h2>
+        <h3>Technical Challenges</h3>
+        <ul>
+            <li><strong>Decoherence:</strong> Quantum states are extremely fragile and decay quickly</li>
+            <li><strong>Error Rates:</strong> Current quantum gates have high error rates compared to classical computers</li>
+            <li><strong>Scalability:</strong> Building systems with enough qubits for practical applications</li>
+            <li><strong>Control Systems:</strong> Precise control of quantum operations</li>
+        </ul>
+
+        <h3>Practical Limitations</h3>
+        <ul>
+            <li><strong>Quantum Error Correction:</strong> Requires thousands of physical qubits per logical qubit</li>
+            <li><strong>Limited Algorithms:</strong> Few quantum algorithms show clear advantages</li>
+            <li><strong>Classical Interface:</strong> Input/output still requires classical processing</li>
+            <li><strong>Cost:</strong> Extremely expensive to build and maintain quantum systems</li>
+        </ul>
+
+        <h3>NISQ Era</h3>
+        <p>We are currently in the Noisy Intermediate-Scale Quantum (NISQ) era, characterized by quantum computers with 50-1000 qubits that are too noisy for full error correction but may still provide advantages for specific problems.</p>
+
+        <h2 id="future">Future Prospects</h2>
+        <h3>Quantum Advantage</h3>
+        <p>The point where quantum computers outperform classical computers for practically relevant problems. Google claimed quantum supremacy in 2019, though for a specific, artificial problem.</p>
+
+        <h3>Fault-Tolerant Quantum Computing</h3>
+        <p>Future quantum computers with full error correction will be able to run long, complex algorithms reliably, potentially revolutionizing multiple fields.</p>
+
+        <h3>Quantum Internet</h3>
+        <p>A network of quantum computers connected by quantum communication channels, enabling distributed quantum computing and ultra-secure communication.</p>
+
+        <h3>Hybrid Systems</h3>
+        <p>Integration of quantum and classical computing systems to leverage the strengths of both approaches for different aspects of complex problems.</p>
+
+        <h3>Industry Integration</h3>
+        <ul>
+            <li><strong>Cloud Access:</strong> Quantum computing as a service through cloud platforms</li>
+            <li><strong>Specialized Applications:</strong> Quantum computers optimized for specific industries</li>
+            <li><strong>Software Ecosystem:</strong> Development of quantum programming languages and tools</li>
+            <li><strong>Education:</strong> Training the next generation of quantum programmers and engineers</li>
+        </ul>
+
+        <h3>Timeline Predictions</h3>
+        <ul>
+            <li><strong>2020s:</strong> NISQ applications, quantum advantage for specific problems</li>
+            <li><strong>2030s:</strong> Early fault-tolerant systems, practical applications in optimization</li>
+            <li><strong>2040s+:</strong> Widespread quantum computing integration, quantum internet deployment</li>
+        </ul>
+
+        <div class="see-also">
+            <h3>See also</h3>
+            <ul>
+                <li><a href="#">Quantum Mechanics</a></li>
+                <li><a href="#">Quantum Information</a></li>
+                <li><a href="#">Quantum Cryptography</a></li>
+                <li><a href="#">Quantum Entanglement</a></li>
+                <li><a href="#">Superposition</a></li>
+                <li><a href="#">Quantum Algorithms</a></li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Internet of Things (IoT) - Wikipedia</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Lato, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            background-color: #f6f6f6;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 20px;
+            border: 1px solid #a2a9b1;
+        }
+        h1 {
+            font-family: 'Linux Libertine', Georgia, Times, serif;
+            border-bottom: 3px solid #a2a9b1;
+            padding-bottom: 5px;
+            margin-bottom: 20px;
+        }
+        h2 {
+            font-family: 'Linux Libertine', Georgia, Times, serif;
+            border-bottom: 1px solid #a2a9b1;
+            padding-bottom: 3px;
+            margin-top: 30px;
+        }
+        .infobox {
+            float: right;
+            width: 300px;
+            border: 1px solid #a2a9b1;
+            margin: 0 0 20px 20px;
+            padding: 10px;
+            background-color: #f8f9fa;
+        }
+        .infobox h3 {
+            margin-top: 0;
+            text-align: center;
+            background-color: #ccccff;
+            padding: 5px;
+            margin: -10px -10px 10px -10px;
+        }
+        .toc {
+            border: 1px solid #a2a9b1;
+            background-color: #f8f9fa;
+            padding: 10px;
+            display: inline-block;
+            margin: 20px 0;
+        }
+        .toc h3 {
+            margin-top: 0;
+        }
+        .toc ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+        .toc li {
+            margin: 5px 0;
+        }
+        .toc a {
+            text-decoration: none;
+            color: #0645ad;
+        }
+        .toc a:hover {
+            text-decoration: underline;
+        }
+        a {
+            color: #0645ad;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        .reference {
+            font-size: 0.8em;
+            color: #0645ad;
+        }
+        .see-also {
+            background-color: #f8f9fa;
+            border: 1px solid #a2a9b1;
+            padding: 10px;
+            margin: 20px 0;
+        }
+        @media (max-width: 768px) {
+            .infobox {
+                float: none;
+                width: 100%;
+                margin: 20px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="infobox">
+            <h3>Internet of Things</h3>
+            <p><strong>Acronym:</strong> IoT</p>
+            <p><strong>First coined:</strong> 1999 (Kevin Ashton)</p>
+            <p><strong>Connected devices:</strong> 50+ billion (projected 2030)</p>
+            <p><strong>Market size:</strong> $478 billion (2022)</p>
+            <p><strong>Key technologies:</strong> Sensors, Connectivity, Cloud Computing</p>
+        </div>
+
+        <h1>Internet of Things (IoT)</h1>
+
+        <p>The <strong>Internet of Things (IoT)</strong> describes a network of physical objects ("things") that are embedded with sensors, software, and other technologies for the purpose of connecting and exchanging data with other devices and systems over the internet. These devices range from ordinary household objects to sophisticated industrial tools.</p>
+
+        <div class="toc">
+            <h3>Contents</h3>
+            <ul>
+                <li><a href="#overview">1. Overview</a></li>
+                <li><a href="#architecture">2. IoT Architecture</a></li>
+                <li><a href="#technologies">3. Key Technologies</a></li>
+                <li><a href="#applications">4. Applications</a></li>
+                <li><a href="#benefits">5. Benefits and Challenges</a></li>
+                <li><a href="#security">6. Security and Privacy</a></li>
+                <li><a href="#future">7. Future Trends</a></li>
+            </ul>
+        </div>
+
+        <h2 id="overview">Overview</h2>
+        <p>The term "Internet of Things" was first coined by Kevin Ashton in 1999 while working at Procter & Gamble. The concept has evolved significantly with advances in wireless technologies, micro-electromechanical systems (MEMS), microservices, and the internet.</p>
+
+        <p>IoT enables objects to be sensed or controlled remotely across existing network infrastructure, creating opportunities for more direct integration of the physical world into computer-based systems, resulting in improved efficiency, accuracy, and economic benefit.</p>
+
+        <h3>Key Characteristics</h3>
+        <ul>
+            <li><strong>Connectivity:</strong> Devices are connected to the internet or local networks</li>
+            <li><strong>Sensing:</strong> Ability to collect data from the environment through sensors</li>
+            <li><strong>Data Processing:</strong> Capability to process and analyze collected data</li>
+            <li><strong>User Interface:</strong> Methods for users to interact with and control devices</li>
+            <li><strong>Automation:</strong> Ability to perform actions without human intervention</li>
+        </ul>
+
+        <h2 id="architecture">IoT Architecture</h2>
+        <h3>Four-Layer Architecture</h3>
+        <h4>1. Perception Layer (Physical Layer)</h4>
+        <p>The lowest layer consisting of physical devices, sensors, and actuators that collect data from the environment.</p>
+
+        <h4>2. Network Layer (Connectivity Layer)</h4>
+        <p>Responsible for connecting devices and transmitting data to upper layers through various communication protocols.</p>
+
+        <h4>3. Processing Layer (Data Processing Layer)</h4>
+        <p>Processes, analyzes, and stores the data received from the network layer using cloud computing, edge computing, or data centers.</p>
+
+        <h4>4. Application Layer (Business Layer)</h4>
+        <p>Provides application-specific services to users and manages the overall IoT system.</p>
+
+        <h3>Edge Computing Integration</h3>
+        <p>Modern IoT architectures often incorporate edge computing to process data closer to its source, reducing latency and bandwidth usage while improving real-time decision-making capabilities.</p>
+
+        <h2 id="technologies">Key Technologies</h2>
+        <h3>Sensors and Actuators</h3>
+        <ul>
+            <li><strong>Temperature Sensors:</strong> Monitor environmental conditions</li>
+            <li><strong>Motion Sensors:</strong> Detect movement and presence</li>
+            <li><strong>Pressure Sensors:</strong> Measure force and pressure levels</li>
+            <li><strong>Camera Sensors:</strong> Capture visual data</li>
+            <li><strong>GPS Sensors:</strong> Provide location tracking</li>
+            <li><strong>Actuators:</strong> Perform physical actions based on commands</li>
+        </ul>
+
+        <h3>Connectivity Technologies</h3>
+        <h4>Short-Range Communication</h4>
+        <ul>
+            <li><strong>Wi-Fi:</strong> High-speed local area networking</li>
+            <li><strong>Bluetooth/BLE:</strong> Low-power personal area networking</li>
+            <li><strong>Zigbee:</strong> Low-power mesh networking for home automation</li>
+            <li><strong>NFC:</strong> Very short-range communication for payments and access control</li>
+        </ul>
+
+        <h4>Long-Range Communication</h4>
+        <ul>
+            <li><strong>Cellular (4G/5G):</strong> High-speed wide area networking</li>
+            <li><strong>LoRaWAN:</strong> Low-power wide area networking for IoT</li>
+            <li><strong>Sigfox:</strong> Ultra-narrow band communication for simple IoT devices</li>
+            <li><strong>Satellite:</strong> Global coverage for remote locations</li>
+        </ul>
+
+        <h3>Data Processing and Analytics</h3>
+        <ul>
+            <li><strong>Cloud Computing:</strong> Scalable data storage and processing</li>
+            <li><strong>Edge Computing:</strong> Local data processing for real-time applications</li>
+            <li><strong>Machine Learning:</strong> Pattern recognition and predictive analytics</li>
+            <li><strong>Big Data Analytics:</strong> Processing large volumes of IoT data</li>
+        </ul>
+
+        <h2 id="applications">Applications</h2>
+        <h3>Smart Homes</h3>
+        <ul>
+            <li><strong>Smart Thermostats:</strong> Automated climate control and energy savings</li>
+            <li><strong>Security Systems:</strong> Smart locks, cameras, and alarm systems</li>
+            <li><strong>Lighting Control:</strong> Automated and remote-controlled lighting</li>
+            <li><strong>Smart Appliances:</strong> Connected refrigerators, washing machines, and ovens</li>
+            <li><strong>Voice Assistants:</strong> Amazon Alexa, Google Assistant, Apple Siri</li>
+        </ul>
+
+        <h3>Smart Cities</h3>
+        <ul>
+            <li><strong>Traffic Management:</strong> Intelligent traffic lights and congestion monitoring</li>
+            <li><strong>Smart Parking:</strong> Real-time parking space availability</li>
+            <li><strong>Environmental Monitoring:</strong> Air quality and noise level tracking</li>
+            <li><strong>Waste Management:</strong> Smart bins with fill-level sensors</li>
+            <li><strong>Street Lighting:</strong> Adaptive lighting based on usage patterns</li>
+        </ul>
+
+        <h3>Industrial IoT (IIoT)</h3>
+        <ul>
+            <li><strong>Predictive Maintenance:</strong> Equipment monitoring to prevent failures</li>
+            <li><strong>Asset Tracking:</strong> Real-time location and status of industrial assets</li>
+            <li><strong>Quality Control:</strong> Automated inspection and testing systems</li>
+            <li><strong>Supply Chain Optimization:</strong> End-to-end visibility and tracking</li>
+            <li><strong>Energy Management:</strong> Monitoring and optimizing energy consumption</li>
+        </ul>
+
+        <h3>Healthcare IoT</h3>
+        <ul>
+            <li><strong>Wearable Devices:</strong> Fitness trackers, smartwatches, medical monitors</li>
+            <li><strong>Remote Patient Monitoring:</strong> Continuous health tracking from home</li>
+            <li><strong>Smart Pills:</strong> Ingestible sensors for medication compliance</li>
+            <li><strong>Hospital Asset Tracking:</strong> Location of medical equipment and patients</li>
+            <li><strong>Telemedicine:</strong> Remote healthcare delivery through connected devices</li>
+        </ul>
+
+        <h3>Agriculture IoT</h3>
+        <ul>
+            <li><strong>Precision Farming:</strong> Soil moisture and nutrient monitoring</li>
+            <li><strong>Livestock Monitoring:</strong> Animal health and location tracking</li>
+            <li><strong>Crop Monitoring:</strong> Growth conditions and pest detection</li>
+            <li><strong>Irrigation Systems:</strong> Automated watering based on soil conditions</li>
+            <li><strong>Weather Stations:</strong> Localized weather monitoring and prediction</li>
+        </ul>
+
+        <h2 id="benefits">Benefits and Challenges</h2>
+        <h3>Benefits</h3>
+        <ul>
+            <li><strong>Efficiency:</strong> Automation and optimization of processes</li>
+            <li><strong>Cost Savings:</strong> Reduced operational costs through smart resource management</li>
+            <li><strong>Convenience:</strong> Remote monitoring and control capabilities</li>
+            <li><strong>Data Insights:</strong> Better decision-making through data analytics</li>
+            <li><strong>Innovation:</strong> New business models and service opportunities</li>
+            <li><strong>Sustainability:</strong> Optimized resource usage and reduced waste</li>
+        </ul>
+
+        <h3>Challenges</h3>
+        <ul>
+            <li><strong>Security Vulnerabilities:</strong> Increased attack surface and potential privacy breaches</li>
+            <li><strong>Interoperability:</strong> Difficulty integrating devices from different manufacturers</li>
+            <li><strong>Scalability:</strong> Managing massive numbers of connected devices</li>
+            <li><strong>Data Management:</strong> Handling and processing enormous amounts of data</li>
+            <li><strong>Power Consumption:</strong> Battery life and energy efficiency for remote devices</li>
+            <li><strong>Standardization:</strong> Lack of universal standards and protocols</li>
+        </ul>
+
+        <h2 id="security">Security and Privacy</h2>
+        <h3>Security Threats</h3>
+        <ul>
+            <li><strong>Device Hijacking:</strong> Unauthorized control of IoT devices</li>
+            <li><strong>DDoS Attacks:</strong> Using compromised devices for distributed attacks</li>
+            <li><strong>Data Breaches:</strong> Unauthorized access to sensitive information</li>
+            <li><strong>Man-in-the-Middle Attacks:</strong> Interception of device communications</li>
+            <li><strong>Firmware Vulnerabilities:</strong> Exploitation of outdated or flawed software</li>
+        </ul>
+
+        <h3>Security Best Practices</h3>
+        <ul>
+            <li><strong>Strong Authentication:</strong> Multi-factor authentication and strong passwords</li>
+            <li><strong>Encryption:</strong> End-to-end encryption for data transmission and storage</li>
+            <li><strong>Regular Updates:</strong> Keeping device firmware and software current</li>
+            <li><strong>Network Segmentation:</strong> Isolating IoT devices from critical systems</li>
+            <li><strong>Monitoring:</strong> Continuous monitoring for unusual device behavior</li>
+            <li><strong>Privacy by Design:</strong> Building privacy considerations into IoT systems</li>
+        </ul>
+
+        <h2 id="future">Future Trends</h2>
+        <h3>5G Connectivity</h3>
+        <p>Ultra-fast, low-latency 5G networks will enable new IoT applications requiring real-time response, such as autonomous vehicles and industrial automation.</p>
+
+        <h3>AI Integration</h3>
+        <p>Artificial intelligence and machine learning will be increasingly integrated into IoT devices for autonomous decision-making and predictive capabilities.</p>
+
+        <h3>Edge AI</h3>
+        <p>Processing AI algorithms directly on IoT devices to reduce latency and improve privacy by keeping data local.</p>
+
+        <h3>Digital Twins</h3>
+        <p>Virtual replicas of physical systems that enable simulation, monitoring, and optimization of real-world processes.</p>
+
+        <h3>Autonomous Systems</h3>
+        <p>Self-driving vehicles, autonomous drones, and robotic systems that can operate independently using IoT technologies.</p>
+
+        <h3>Sustainable IoT</h3>
+        <p>Focus on energy-efficient devices, renewable energy sources, and environmentally friendly IoT solutions.</p>
+
+        <div class="see-also">
+            <h3>See also</h3>
+            <ul>
+                <li><a href="#">Smart City</a></li>
+                <li><a href="#">Industrial Internet of Things</a></li>
+                <li><a href="#">Edge Computing</a></li>
+                <li><a href="#">Machine-to-Machine Communication</a></li>
+                <li><a href="#">Sensor Networks</a></li>
+                <li><a href="#">Ubiquitous Computing</a></li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
